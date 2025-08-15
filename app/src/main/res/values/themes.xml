@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Shopping_ListApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6200EE</item> <!-- or your color -->
+        <item name="colorPrimaryVariant">#FF3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+    </style>
+
+    <style name="Theme.Shopping_ListApp" parent="Base.Theme.Shopping_ListApp" />
+</resources>
